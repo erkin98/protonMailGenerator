@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "name": "sample_actions",
+    "description": "Safe example actions. Dry-run unless you pass --execute."
+  },
+  "settings": {
+    "default_wait_seconds": 0.5
+  },
+  "actions": [
+    {
+      "type": "open_url",
+      "url": "https://example.com"
+    },
+    {
+      "type": "wait",
+      "seconds": 2
+    },
+    {
+      "type": "hotkey",
+      "keys": ["ctrl", "l"]
+    },
+    {
+      "type": "type",
+      "text": "https://example.com\n"
+    },
+    {
+      "type": "wait",
+      "seconds": 1
+    },
+    {
+      "type": "screenshot",
+      "path": "output/example.png"
+    }
+  ]
+}

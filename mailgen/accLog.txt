@@ -1,1 +1,2 @@
-mail:password
+# This file is kept for backwards-compatibility with the original repository.
+# The refactored template does not write credentials or accounts here.
